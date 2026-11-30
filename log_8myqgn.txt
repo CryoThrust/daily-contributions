@@ -1,0 +1,5 @@
+[2026-11-30 11:02:35] Entry #8myqgn
+Status: queued
+Health: healthy
+Token: jcmlgyzmoykvhc9ps7t1
+Score: 50
