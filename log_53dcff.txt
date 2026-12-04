@@ -1,5 +1,0 @@
-[2026-11-30 11:08:53] Entry #53dcff
-Status: idle
-Health: nominal
-Token: 959etkwksr38c635aabr
-Score: 38
