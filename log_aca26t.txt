@@ -1,5 +1,0 @@
-[2026-12-01 14:35:32] Entry #aca26t
-Status: queued
-Health: optimal
-Token: vfqwiu55fpnqcankrl14
-Score: 14
