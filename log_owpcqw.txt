@@ -1,5 +1,0 @@
-[2026-12-01 18:03:32] Entry #owpcqw
-Status: running
-Health: healthy
-Token: bui5aebhjdv9hfgij4lb
-Score: 39

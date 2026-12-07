@@ -1,5 +1,0 @@
-[2026-12-01 16:08:42] Entry #zejlb8
-Status: running
-Health: stable
-Token: ugu9ymsmyd44cherk9as
-Score: 99
