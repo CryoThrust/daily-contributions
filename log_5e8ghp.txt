@@ -1,5 +1,0 @@
-[2026-12-03 20:01:55] Entry #5e8ghp
-Status: queued
-Health: good
-Token: oquykr1psfo2xrzxieia
-Score: 11
