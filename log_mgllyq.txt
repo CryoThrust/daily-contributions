@@ -1,5 +1,0 @@
-[2026-12-04 10:12:48] Entry #mgllyq
-Status: active
-Health: good
-Token: tr0f0zqfe70515m907x1
-Score: 35
