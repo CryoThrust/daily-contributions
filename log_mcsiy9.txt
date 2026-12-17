@@ -1,5 +1,0 @@
-[2026-12-08 14:05:40] Entry #mcsiy9
-Status: queued
-Health: improving
-Token: 987dicr5vryoil2cb3tv
-Score: 26
