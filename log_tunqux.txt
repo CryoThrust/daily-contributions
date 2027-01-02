@@ -1,5 +1,0 @@
-[2026-12-27 15:12:18] Entry #tunqux
-Status: idle
-Health: healthy
-Token: ckaakz9zrt3wkx9z9gfi
-Score: 39
